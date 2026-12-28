@@ -6,10 +6,14 @@
 
 La Paz, Bolivia · Secretary, **IEEE AP-S Bolivia Chapter** (2025–2027) · Top 2 Worldwide, **IEEE HardwAIre Challenge 2026**
 
-[![Portfolio Website](https://img.shields.io/badge/Live%20Portfolio-alejandrodock.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://alejandrodock.github.io)
+[![Portfolio Website](https://img.shields.io/badge/Live%20Portfolio-alejandrodock.github.io-ff4d1a?style=for-the-badge&logo=githubpages&logoColor=white)](https://alejandrodock.github.io)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7406--1778-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7406-1778)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iamendoza1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamendoza1)
-[![Email](https://img.shields.io/badge/Email-iamendoza%40ieee.org-00629B?style=for-the-badge&logo=ieee&logoColor=white)](mailto:iamendoza@ieee.org)
+[![Email](https://img.shields.io/badge/Email-iamendoza%40ieee.org-111114?style=for-the-badge&logo=ieee&logoColor=white)](mailto:iamendoza@ieee.org)
+
+<br />
+
+[![Interactive Engineering Portfolio Preview](portfolio-preview.png)](https://alejandrodock.github.io)
 
 </div>
 
