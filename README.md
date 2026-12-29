@@ -4,7 +4,7 @@
 
 ### Electronics & Telecommunications Engineer · RF & Reconfigurable Antennas · Embedded STM32 / TinyML · Post-Quantum Networking
 
-La Paz, Bolivia · Secretary, **IEEE AP-S Bolivia Chapter** (2025–2027) · Top 2 Worldwide, **IEEE HardwAIre Challenge 2026**
+La Paz, Bolivia · **2+ Years Experience** · **Hybrid / Remote / On-Site** · Secretary, **IEEE AP-S Bolivia Chapter** · Advisor, **IEEE AP-S UMSA** · Top 2 Worldwide, **IEEE HardwAIre Challenge 2026**
 
 [![Portfolio Website](https://img.shields.io/badge/Live%20Portfolio-alejandrodock.github.io-ff4d1a?style=for-the-badge&logo=githubpages&logoColor=white)](https://alejandrodock.github.io)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7406--1778-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7406-1778)
@@ -21,7 +21,7 @@ La Paz, Bolivia · Secretary, **IEEE AP-S Bolivia Chapter** (2025–2027) · Top
 
 ## About Me
 
-I am an **Electronics & Telecommunications Engineering** graduate/candidate (**Universidad Mayor de San Andrés — UMSA**) and **Higher Technician in Industrial Informatics** (**E.I.S. "Pedro Domingo Murillo"**) passionate about building **end-to-end physical-to-cloud engineering systems** — from custom **RF/microwave PCBs and full-wave electromagnetic simulations** to **ultra-low-power STM32 + TinyML edge nodes** and **post-quantum network infrastructure**.
+I am an **Electronics & Telecommunications Engineering** graduate/candidate (**Universidad Mayor de San Andrés — UMSA**, capstone thesis completed and awaiting final defense) who also holds a **Degree in Industrial Informatics**, with **2+ years of hands-on experience** building **end-to-end physical-to-cloud engineering systems** — from custom **RF/microwave PCBs and full-wave electromagnetic simulations** to **ultra-low-power STM32 + TinyML edge nodes**, **Linux/fiber network infrastructure**, and **post-quantum networking**. Open to **Hybrid, Remote, and On-Site** engineering collaborations worldwide.
 
 - **Research & Engineering Focus:** Reconfigurable Antennas & ISAC (5.2 GHz), TinyML & Low-Power Embedded Telemetry (STM32 / LoRa), Post-Quantum Cryptography (ML-KEM / ML-DSA) over Degraded WANs, and IEC 61724-1 Industrial Photovoltaic Monitoring.
 - **Leadership & Recognition:** **Top 2 Worldwide** in the *IEEE HardwAIre Challenge 2026* (`GlacioGuard`), **Secretary** of the *IEEE Antennas and Propagation Society (AP-S) Bolivia Chapter*, **Student Branch Advisor** (*IEEE AP-S UMSA*), **Galactic Problem Solver** (*NASA Space Apps Challenge*), and **70-hour STEM Robotics Mentor** (*IEEE TryEngineering*).
@@ -67,6 +67,6 @@ I am an **Electronics & Telecommunications Engineering** graduate/candidate (**U
 - **Researcher & Chapter Secretary** — *IEEE Antennas and Propagation Society (AP-S) Bolivia* (2025–Present) · RF/microwave research, antenna workshops & technical outreach.
 - **IT & Network Infrastructure Intern** — *Enterprise Fiber & Network Operations* (2025–2026) · Optical ONT/router provisioning, LAN/WAN, VPNs, and critical service monitoring.
 - **IT & Systems Intern** — *Agencia Boliviana de Energía Nuclear (ABEN)* (2024) · Resolved 120+ Linux server incidents (20 min MTTR) and remediated 14 critical security vulnerabilities (+60% security posture).
-- **Robotics & Networks Lab Assistant** — *E.I.S. "Pedro Domingo Murillo"* (2024–2025) · MikroTik VLAN/QoS/routing labs, Proxmox VM infrastructure, and structured cabling.
+- **Robotics & Networks Lab Assistant** — *Industrial Informatics & Networking Lab* (2024–2025) · MikroTik VLAN/QoS/routing labs, Proxmox VM infrastructure, and structured cabling.
 - **Teaching Assistant (Network Theory I)** — *UMSA Faculty of Engineering* (2024) · Mentored 70 students (+27% pass rate) and authored 20+ network simulation labs.
 - **Certifications:** Cisco *CCNA: Introduction to Networks*, *CCNA: Switching & Wireless Essentials*, *Introduction to Cybersecurity*; Internet Society Foundation (*Internet Governance*, *LAN/Wi-Fi & DNS*); Microsoft (*Software Development Foundations*).
